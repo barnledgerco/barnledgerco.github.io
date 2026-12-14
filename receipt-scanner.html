@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farm Receipt Scanner for Google Sheets | BarnLedgerCo</title>
+  <meta name="description" content="Photograph or email a farm receipt and AI adds it to your Schedule F tracker in Google Sheets. Runs in your own Google account with your own free Gemini key. Unlocked code.">
+  <link rel="canonical" href="https://barnledgerco.github.io/receipt-scanner.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BarnLedgerCo">
+  <meta property="og:url" content="https://barnledgerco.github.io/receipt-scanner.html">
+  <meta property="og:title" content="Farm Receipt Scanner for Google Sheets | BarnLedgerCo">
+  <meta property="og:description" content="Photograph or email a farm receipt and AI adds it to your Schedule F tracker in Google Sheets. Runs in your own Google account with your own free Gemini key.">
+  <meta property="og:image" content="https://barnledgerco.github.io/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#2E5E3E">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .prose { max-width: 760px; }
+    .prose h2 { margin-top: 2rem; }
+    .prose ul { padding-left: 1.2rem; }
+    .prose li { margin-bottom: 0.4rem; }
+    .note { border-left: 4px solid #2E5E3E; background: #f3f7f2; padding: 0.8rem 1rem; margin: 1.2rem 0; }
+    .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1rem; }
+    .shots img { width: 100%; height: auto; border: 1px solid #ccc; }
+    @media (max-width: 700px) { .shots { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://barnledgerco.github.io/" aria-label="BarnLedgerCo home">
+        <img src="images/logo.png" alt="BarnLedgerCo" width="821" height="189">
+      </a>
+      <div class="header-end">
+        <nav class="nav" aria-label="Primary">
+          <a href="https://barnledgerco.github.io/#templates">Templates</a>
+          <a href="https://barnledgerco.github.io/#checklist">Free checklist</a>
+          <a href="https://barnledgerco.github.io/#gear">Farm gear</a>
+          <a href="receipt-scanner.html">Receipt scanner</a>
+        </nav>
+        <a class="nav-etsy" data-goatcounter-click="etsy-shop" href="https://www.etsy.com/shop/BarnLedgerCo" rel="noopener noreferrer" target="_blank">Etsy shop</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">New: AI receipt scanning for Google Sheets</p>
+          <h1>Farm Receipt Scanner for Google Sheets</h1>
+          <p class="lead">Photograph a farm receipt, drop it in a Google Drive folder or email it to yourself, and the scanner reads it with Google's Gemini AI and adds it to the Expenses or Income tab of your Schedule F tracker. It keeps checking for new receipts about every 15 minutes.</p>
+          <ul class="pills">
+            <li>Google Sheets</li>
+            <li>Your own Google account</li>
+            <li>Your own free Gemini key</li>
+            <li>Unlocked code</li>
+            <li>One-time purchase</li>
+          </ul>
+          <p class="price">$19</p>
+          <div class="actions">
+            <!-- https://www.etsy.com/listing/4640407014/farm-receipt-scanner-for-google-sheets: replace with the new listing URL once it is live -->
+            <a class="btn btn-primary" data-goatcounter-click="etsy-receipt-scanner" href="https://www.etsy.com/listing/4640407014/farm-receipt-scanner-for-google-sheets" rel="noopener noreferrer" target="_blank">Get it on Etsy</a>
+            <a class="btn btn-secondary" href="#safe">Is it safe?</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="images/receipt-scanner/MAIN_PHOTO.png" width="1200" height="900" alt="Farm Receipt Scanner output: scanned receipts sorted into Schedule F Expenses and Income rows.">
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap prose">
+        <div class="section-head">
+          <h2>What it does</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <ul>
+          <li>Reads receipt and income document photos and PDFs. JPG or PNG is recommended; iPhone HEIC photos need to be saved as JPG.</li>
+          <li>Two ways in: a Google Drive inbox folder, or your own Gmail plus-address (yourname+receipts@ or yourname+income@).</li>
+          <li>Sorts each document as an expense or income and picks a Schedule F category.</li>
+          <li>Splits a receipt that covers several categories into one row per category.</li>
+          <li>Settlement sheets from sale barns and grain elevators: books the gross sale on Income and the deductions on Expenses.</li>
+          <li>Links each row to the original receipt.</li>
+          <li>Sends anything unclear, a possible duplicate, or a refund to a Needs Review tab with the reason, instead of guessing.</li>
+          <li>Runs on its own about every 15 minutes once you turn on auto-scan. The first scan looks back 90 days in Gmail.</li>
+        </ul>
+
+        <div class="section-head">
+          <h2>How setup works</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <p>After purchase you download a zip with a Start Here PDF, a step-by-step Setup Guide with screenshots, and reference copies of the script. You click a link to make your own copy of the Google Sheets template. The script is already built in, so there's no code to paste. Setup takes about 15 to 20 minutes, once, on a computer. You'll need a Google account and your own free Gemini API key from Google AI Studio.</p>
+        <p>It runs entirely inside your own Google account. There's nothing to log into on this website, no app to install, and no monthly fee from BarnLedgerCo.</p>
+
+        <div class="section-head" id="safe">
+          <h2>Is it safe?</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <ul>
+          <li><strong>The code is fully unlocked.</strong> Nothing is hidden or locked. You can read every line in your copy under Extensions &gt; Apps Script, or in the included Code.gs.</li>
+          <li><strong>Check it yourself.</strong> Paste the code into any AI assistant (ChatGPT, Gemini, Claude, Grok, or another) and ask it to verify that it's safe.</li>
+          <li><strong>Gmail access is read-only.</strong> The scanner can't send, change, label, or delete email.</li>
+          <li><strong>Your data stays in your account.</strong> Your receipts and sheet never touch BarnLedgerCo servers. The only outside connection is from your script to Google's Gemini service, using your own key.</li>
+          <li>Google shows a "Google hasn't verified this app" screen during setup. That's normal for a private script in your own sheet, and the guide explains it and each of the 6 permissions.</li>
+        </ul>
+
+        <div class="note">
+          <strong>Privacy note about Gemini:</strong> On Google's free Gemini tier, submissions may be used by Google to improve its products. Google's paid tier doesn't do that. On the free tier, don't scan documents that show sensitive personal information such as full Social Security or bank account numbers.
+        </div>
+
+        <div class="shots">
+          <img src="images/receipt-scanner/14-receipt-email.png" width="1314" height="540" alt="A receipt photo emailed to a Gmail plus-receipts address.">
+          <img src="images/receipt-scanner/15-scan-summary.png" width="402" height="283" alt="Scan finished summary showing rows added to Expenses and Income and items sent to Needs Review.">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="copyright">&copy; 2026 BarnLedgerCo</p>
+      <p><a data-goatcounter-click="etsy-shop" href="https://www.etsy.com/shop/BarnLedgerCo" rel="noopener noreferrer" target="_blank">Etsy shop</a> &middot; Instant-download farm record templates for Excel 2019+, Microsoft 365, and Google Sheets.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases.</p>
+      <p>These templates, the receipt scanner, and the free checklist are record-keeping tools. They are not tax, legal, veterinary, or accounting advice, and they do not prepare or file a tax return.</p>
+    </div>
+  </footer>
+<script data-goatcounter="https://barnledgerco.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
