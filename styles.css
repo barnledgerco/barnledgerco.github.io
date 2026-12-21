@@ -298,11 +298,17 @@ section { padding: 3.1rem 0; }
 #checklist { background: var(--green); color: var(--cream); }
 #checklist h2, #checklist p { color: var(--cream); }
 #gear { background: var(--cream); }
+#homestead { background: var(--cream); }
 
 /* Product cards */
 .grid-4 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
 }
 .card {
@@ -505,7 +511,7 @@ section { padding: 3.1rem 0; }
 
 /* Responsive */
 @media (max-width: 960px) {
-  .grid-gear { grid-template-columns: repeat(2, 1fr); }
+  .grid-gear, .grid-3 { grid-template-columns: repeat(2, 1fr); }
   .hero-grid, .checklist-grid {
     grid-template-columns: 1fr;
     gap: 1.8rem;
@@ -533,7 +539,7 @@ section { padding: 3.1rem 0; }
     min-height: 40px;
   }
   .nav-etsy { font-size: 0.86rem; padding: 0.35rem 0.75rem; }
-  .grid-4, .grid-gear { grid-template-columns: 1fr; }
+  .grid-4, .grid-gear, .grid-3 { grid-template-columns: 1fr; }
   section { padding: 2.3rem 0; }
   .hero h1 { font-size: 1.7rem; }
 }
